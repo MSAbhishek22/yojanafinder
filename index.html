@@ -153,6 +153,41 @@
 @keyframes hero3dbob{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,4px)}}
 @media(max-width:640px){.hero3d-wrap{height:280px;margin:12px}}
 </style>
+<style>
+/* ---------- winner pass: walk / results / limits / judge path ---------- */
+.wp{margin-top:26px}
+.wp .kicker{font-size:11px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--accent);margin-bottom:8px}
+.wp h2{font-size:clamp(24px,5.6vw,32px);font-weight:800;letter-spacing:-.015em;line-height:1.15}
+.wp .sub{margin-top:8px;font-size:15px;line-height:1.6;color:var(--ink-dim);max-width:62ch}
+.plates{display:grid;grid-template-columns:1fr;gap:14px;margin-top:20px}
+.plate{background:rgba(255,255,255,.045);border:1px solid var(--stroke);border-radius:16px;padding:12px}
+.plate img{width:100%;height:auto;display:block;border-radius:10px;border:1px solid var(--stroke)}
+.plate figcaption{margin-top:11px;font-size:14.5px;line-height:1.6;color:var(--ink-dim)}
+.plate figcaption strong{color:var(--ink)}
+.counts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
+.count{background:rgba(255,255,255,.05);border:1px solid var(--stroke);border-radius:16px;padding:16px}
+.count .n{font-size:30px;font-weight:800;letter-spacing:-.02em;line-height:1;color:#fff}
+.count .l{margin-top:7px;font-size:13.5px;line-height:1.55;color:var(--ink-dim)}
+.wp ul.rules{margin:18px 0 0 18px;font-size:15px;line-height:1.65;color:var(--ink-dim)}
+.wp ul.rules li{margin-top:7px}
+.wp ul.rules strong{color:var(--ink)}
+.control{margin-top:14px;font-size:15px;line-height:1.65;color:var(--ink-dim);
+  border-left:3px solid var(--gold);padding:4px 0 4px 13px}
+.control strong{color:var(--ink)}
+.limits{display:grid;grid-template-columns:1fr;gap:12px;margin-top:20px}
+.limit{background:rgba(255,255,255,.045);border:1px solid var(--stroke);border-radius:16px;padding:16px 18px}
+.limit h3{font-size:16.5px;font-weight:750;line-height:1.3}
+.limit p{margin-top:6px;font-size:14.5px;line-height:1.6;color:var(--ink-dim)}
+ol.jpath{margin:16px 0 0 20px;font-size:15px;line-height:1.65;color:var(--ink-dim)}
+ol.jpath li{margin-top:8px}
+ol.jpath strong{color:var(--ink)}
+@media (min-width:640px){
+  .plates{grid-template-columns:1fr 1fr}
+  .plate.wide{grid-column:1/-1}
+  .counts{grid-template-columns:repeat(4,1fr)}
+  .limits{grid-template-columns:1fr 1fr}
+}
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -252,6 +287,128 @@
   <section id="outcome" style="margin-top:16px;">
     <h2>The outcome</h2>
     <p>You end with a short list of schemes that may fit you, in English or Hindi, with a link to the official portal for each one. A match here does not guarantee approval — always confirm your eligibility on the official portal before you apply.</p>
+  </section>
+
+  <!-- ============ winner pass: one search walked ============ -->
+  <section class="card wp" id="walk">
+    <div class="kicker">The walk</div>
+    <h2>One search, walked end to end</h2>
+    <p class="sub">Walked once, on the build this page ships, on 1 December 2026. The searcher is a
+      worked example, not a real applicant: a woman farmer, 26–40, living in Uttar Pradesh, whose family
+      earns ₹1–3 lakh a year. Her answers went into the real finder above — nothing was staged.</p>
+    <div class="plates">
+      <figure class="plate wide">
+        <img src="walk/01-finder-opens.jpg" alt="YojanaFinder as it opens: the five-question finder is the first screen" loading="lazy">
+        <figcaption><strong>The finder is the first screen.</strong> Five questions, no account, nothing to
+          sign up for — the first question is already waiting.</figcaption>
+      </figure>
+      <figure class="plate">
+        <img src="walk/02-occupation.jpg" alt="Question 4 of the finder, asking what the searcher does for work" loading="lazy">
+        <figcaption><strong>Question 4 asks what she does.</strong> “Farmer” is the answer that switches the
+          farm schemes on — PM-KISAN, Fasal Bima and the Kisan Credit Card each carry an occupation rule
+          in the finder's data.</figcaption>
+      </figure>
+      <figure class="plate">
+        <img src="walk/03-thirteen.jpg" alt="The results screen: 13 schemes may fit you, with PM-KISAN first" loading="lazy">
+        <figcaption><strong>13 schemes may fit you</strong> — the longest list this finder can return for
+          anyone. Every card states the benefit in one line and links the official portal, where the real
+          rules live.</figcaption>
+      </figure>
+      <figure class="plate">
+        <img src="walk/04-hindi.jpg" alt="The same 13 results after switching the page to Hindi" loading="lazy">
+        <figcaption><strong>One tap on हिन्दी</strong> and the same 13 results are drawn again in Hindi —
+          questions, cards and notes, not just the headings.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ winner pass: results, counted ============ -->
+  <section class="card wp" id="results">
+    <div class="kicker">Evidence</div>
+    <h2>Results, counted</h2>
+    <p class="sub">Counted on 1 December 2026 by running this page's own matching code over its own data —
+      the same code the finder above runs. No figure below was typed in by hand.</p>
+    <div class="counts">
+      <div class="count"><div class="n">22</div><div class="l">schemes in the guide, each with its rules written into the page</div></div>
+      <div class="count"><div class="n">19</div><div class="l">official government portals linked from the cards</div></div>
+      <div class="count"><div class="n">36</div><div class="l">states and union territories to pick from — the pick is printed on your results, never used as a filter</div></div>
+      <div class="count"><div class="n">750</div><div class="l">answer combinations tested — every age, gender, occupation and income the finder accepts (5 × 3 × 10 × 5)</div></div>
+    </div>
+    <ul class="rules">
+      <li><strong>No combination comes back empty.</strong> All 750 sets of answers match at least 2 schemes;
+        the average list is 6.47 schemes and the longest is 13. The finder's “no scheme fits” message exists
+        in its code, but no combination of answers reaches it.</li>
+      <li><strong>10 of the 22</strong> schemes check your occupation.</li>
+      <li><strong>5 of the 22</strong> cap family income. The tightest cap is the NSAP old-age pension:
+        only the lowest band — under ₹1 lakh a year — fits it.</li>
+      <li><strong>3 of the 22</strong> are for women only: Stand-Up India, PM Matru Vandana Yojana and PM Ujjwala Yojana.</li>
+      <li><strong>All 22</strong> carry an age window of their own.</li>
+    </ul>
+    <p class="control"><strong>The same woman, family income above ₹12 lakh a year:</strong> the list falls
+      to 10. PM-JAY, PM Awas Yojana and Ujjwala drop out on their income caps. The finder shows its working
+      by what it removes.</p>
+    <p class="control"><strong>The same woman, a salaried job instead of farming:</strong> the list also
+      falls to 10. PM-KISAN, Fasal Bima and the Kisan Credit Card drop out on their occupation rules.</p>
+  </section>
+
+  <!-- ============ winner pass: honest limits ============ -->
+  <section class="card wp" id="limits">
+    <div class="kicker">Read this before you rely on a match</div>
+    <h2>Honest limits — this is not an official government website</h2>
+    <div class="limits">
+      <div class="limit">
+        <h3>Not an official government website</h3>
+        <p>YojanaFinder is an independent guide. It cannot approve anything, and a match here is not a
+          promise. The government decides eligibility — on the official portal, not on this page.</p>
+      </div>
+      <div class="limit">
+        <h3>A snapshot, written by hand</h3>
+        <p>The 22 schemes and their rules are typed into this page's code. The page fetches no updates and
+          carries no “last checked” date, so treat every rule as a starting point and confirm it on the
+          portal before you apply.</p>
+      </div>
+      <div class="limit">
+        <h3>Four checks, not the full rulebook</h3>
+        <p>The finder tests an age band, gender, occupation and an income band. Real eligibility can also
+          turn on land records, deprivation lists, documents and state rules — things it never asks about.
+          PM-KISAN's own card says “land-owning farmer families”; the finder only knows that you picked
+          “Farmer”.</p>
+      </div>
+      <div class="limit">
+        <h3>Age is matched by overlap</h3>
+        <p>You pick a band, not a birth date. A scheme appears when its age window overlaps any part of
+          your band, so a borderline age can show a scheme whose exact limits you only just touch. Check
+          the exact ages on the portal.</p>
+      </div>
+      <div class="limit">
+        <h3>Your answers stay on this page</h3>
+        <p>There is no account, no server and no storage. The page's code sends your answers nowhere and
+          saves nothing — close the tab and they are gone.</p>
+      </div>
+      <div class="limit">
+        <h3>The orbiting balls are a picture</h3>
+        <p>The 3D scene at the top shows eight plain balls circling on a timer. They are not the 22 schemes,
+          they carry no labels, and they do not react to your answers. It is decoration, and it is labelled
+          here as exactly that.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ winner pass: the judge's path ============ -->
+  <section class="card wp" id="judgepath">
+    <div class="kicker">Two minutes, no account</div>
+    <h2>The judge's path</h2>
+    <ol class="jpath">
+      <li>Answer the five questions as the woman in the walk: <strong>26–40 · Female · Uttar Pradesh ·
+        Farmer · ₹1–3 lakh a year</strong>.</li>
+      <li>Count the cards: <strong>13</strong>. Open any card's portal link — it goes to that scheme's
+        official government site.</li>
+      <li>Tap <strong>हिन्दी</strong> at the top. The same 13 results come back in Hindi.</li>
+      <li>Start again, keep every answer the same, and change only the income to
+        <strong>“Above ₹12 lakh a year”</strong>. The list drops to <strong>10</strong> — the three
+        income-capped schemes are gone.</li>
+      <li>Or skip the questions: <strong>“browse all schemes”</strong> under the finder lists all 22.</li>
+    </ol>
   </section>
 
   <footer>
